@@ -1,0 +1,1235 @@
+@charset "utf-8";
+
+body {
+  font-family: 'Zen Kaku Gothic New', 'NotoSansJP';
+  font-size: 20px;
+  background-color: #ffffff;
+  color: #333333;
+  padding: 0;
+}
+
+
+
+/* ●=パソコン　　■=スマホ */
+
+
+
+
+/* ------------------------- 
+● ヘッダ                 
+　------------------------- */
+
+/* ページごとにHero画像を指定 */
+header {
+  background-image: url(../images/pcHeroFullTainan.jpg);
+  background-position: center -660px;
+}
+
+/* ページごとにヘッダの文字の位置とサイズを指定 */
+.topLogo {
+  display: block;
+  position: absolute;
+  top: 94px;
+  left: 280px;
+  width: 300px;
+  height: 539.82px;
+}
+
+/* 文章 */
+.topBunsyou {
+  display: block;
+  width: 467px;
+  height: 96px;
+  position: absolute;
+  bottom: 20px;
+  right: 20px;  /* marginではなくこちらで */
+  color: #ffffff;
+  font-weight: bold;
+  line-height: 32px;
+  text-align: justify;  /* 全部あっているけれど行によって少しずれがある。これを入れると揃う */
+
+}
+
+/* トップに戻るボタン*/
+.back2TopButton {
+  display: block;
+  position: fixed;
+  top: calc(100vh / 2 - 50px);
+  right: calc((100% - 1366px) / 2 + 20px);
+  z-index: 500;
+}
+
+.back2TopButton img {
+  width: 100px;
+  height: 100px;
+  opacity: 0.5;
+}
+
+
+
+
+
+
+/* ------------------------- 
+● パンくず                
+　------------------------- */
+.navMnu {
+  width: 1366px;
+  height: 58px;
+  font-size: 20px;
+  padding: 20px 1078px 18px 103px;
+  border-bottom: 1px solid #000000;
+}
+
+.navMnu ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+}
+
+.navMnu li::after {
+  content: ">";
+  color: #000000;
+}
+
+.navMnu li:last-child::after {
+  content: "";
+}
+
+.navMnu a {
+  text-decoration: none;
+  color: #000000;
+}
+
+.navMnu li:last-child {
+  color: #000000;
+}
+
+
+
+
+
+
+
+/* ------------------------- 
+● メイン                
+　------------------------- */
+/* タイトル */
+.h2FretPattern {
+  width: 530px;
+  height: 96px;
+  margin: 20px 733px 80px 103px;
+}
+
+.migi {
+  width: 530px;
+  height: 96px;
+  margin: 20px 103px 80px 733px;
+  object-fit: cover;
+}
+
+h2 {
+  /* font-size: 48px;
+  width: 530px; 
+  height: 48px; commonCSSにあるのでいらない*/ 
+  margin: 24px auto 0;
+  /* line-height: 48px; */
+}
+
+.komoji {
+  /* font-size: 24px; */
+  /* line-height: 24px; */
+}
+
+
+
+
+
+
+
+/* ------------------------- 
+● アトラクションsection                 
+　------------------------- */
+.attractionSec {
+  width: 100%;
+  height: 1682px;
+}
+
+h3 {
+  width: 188px;
+  height: 36px;
+  font-size: 36px;
+  font-weight: bold;
+  line-height: 36px;
+  letter-spacing: 0.3em;
+  margin: 0 1003px 20px 0;
+}
+
+
+/* 安平老街 */
+.anpinRougai {
+  width: 1160px;
+  height: 647px;
+  margin: 0 auto;
+  padding-bottom: 80px;
+}
+
+.anpinRougai1 {  /* 一段目.写真とtexts横並びに */
+  display: flex;
+  margin-bottom: 40px;
+}
+
+.imgMain {
+  width: 600px;
+  height: 304px;
+  margin-right: 60px;
+  object-fit: cover;
+}
+
+.bunsyo1 {
+  width: 500px;
+  height: 304px;
+  padding: 40px 40px;
+  line-height: 32px;
+  background-color: #64C99B33;  /* 64C99Bの透明度20％ */
+  text-align: justify;  /* 全部あってるけれど行によって少しずれがある。これを入れると揃う */
+}
+
+.anpinRougai2 {  /* 二段目 */
+  width: 1160px;
+  height: 167px;
+  margin: 0 auto;
+  display: flex;
+}
+
+.imageSet {
+  /* 横並びの写真 */
+  width: 600px;
+  height: 167px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.imgSub {
+  width: 290px;
+  height: 167px;
+  object-fit: cover;
+  /* object-position: center center; */
+}
+
+.bunsyo2 {
+  width: 500px;
+  height: 160px;
+  padding: 48px 40px;
+  margin-left: 60px;
+  line-height: 32px;
+  background-color: #64C99B33;  /* 64C99Bの透明度20％ */
+  text-align: justify;  /* 全部あってるけれど行によって少しずれがある。これを入れると揃う */
+}
+
+
+
+/* ----セクションの間の線 ---- */
+.sectionLine {
+  height: 1px;
+  width: 480px;
+  background-color: #000;
+  margin: 80px auto 80px;
+}
+
+
+
+
+/*　赤崁楼  */
+.sekikanrou {
+  width: 1160px;
+  height: 679px;
+  margin: 80px auto;
+}
+
+.sekikanrou1 {
+  /* 一段目 */
+  display: flex;
+  margin-bottom: 40px;
+}
+
+.imgMain2 {
+  width: 600px;
+  height: 336px;
+  object-fit: cover;
+  margin-right: 60px;
+}
+
+.bunsyo3 {
+  width: 500px;
+  height: 336px;
+  padding: 40px 40px;
+  line-height: 32px;
+  background-color: #64C99B33;  /* 64C99Bの透明度20％ */
+  text-align: justify;  /* 全部あってるけれど行によって少しずれがある。これを入れると揃う */
+}
+
+.sekikanrou2 {
+  /* 二段目 */
+  width: 1200px;
+  height: 167px;
+  margin: 0 auto;
+  display: flex;
+}
+
+.sikaku {
+  width: 500px;
+  height: 160px;
+  background-color: #64C99B33;  /* 64C99Bの透明度20％ */
+  margin-left: 60px;
+}
+
+.bunsyo4 {
+  width: 380px;
+  height: 20px;
+  margin: 40px auto;
+  line-height: 20px;
+  text-align: justify;  /* 全部あってるけれど行によって少しずれがある。これを入れると揃う */
+}
+
+.hutojiPc {
+  display: block;
+  font-weight: bold;
+  width: 199px;
+  height: 20px;
+  margin: 0 auto 40px;
+  line-height: 20px;
+}
+
+.hutojiSp {
+  display: none;
+}
+
+
+
+
+
+/* ------------------------- 
+● グルメsection                
+　------------------------- */
+.gourmetSec {
+  width: 1366px;
+  height: 1596px;
+  margin-bottom: 80px;
+}
+
+/* グルメの上下線 */
+.sectionLineUe {
+  height: 1px;
+  width: 420px;
+  background-color: #000;
+  margin: 0 803px 60px 143px;
+}
+
+.sectionLineShita {
+  height: 1px;
+  width: 420px;
+  background-color: #000;
+  margin: 59.5px 803px 60.5px 143px;
+}
+
+.gourmetSec p:not(.setumei) {
+  width: 420px;
+  height: 96px;
+  line-height: 32px;
+  margin: 0 803px 0 143px;
+  text-align: justify;  /* 全部あってるけれど行によって少しずれがある。これを入れると揃う */
+}
+
+/* 行と列のレイアウト */
+.menuGridContainer {
+  /* 510+60+510=1080 */
+  display: grid;
+  grid-template-columns: 1fr 1fr;  /* 2列 */
+  gap: 60px;  /* アイテム間の間隔 */
+  max-width: 1080px;  /* 横幅を制限する場合 */
+  margin: 0 171px 0 143px;
+}
+
+.menu {
+  width: 510px;
+  height: 492px;
+}
+
+h4 {
+  width: 510px;
+  height: 36px;
+  font-size: 36px;
+  line-height: 36px;
+  margin: 0;
+}
+
+.komoji2 {
+  width: 144px;
+  height: 24px;
+  margin: 12px auto 0 20px;
+  font-size: 24px;
+  line-height: 24px;
+}
+
+.menuGridContainer img {
+  width: 510px;
+  height: 220px;
+  object-fit: cover;
+  margin: 20px 0;
+}
+
+.setumei {
+  width: 510px;
+  height: 96px;
+  line-height: 32px;
+  text-align: justify;  /* 全部あってるけれど行によって少しずれがある。これを入れると揃う */
+}
+
+.openModal {
+  width: 100px;
+  height: 20px;
+  line-height: 20px;
+  margin: 40px 0 40px;
+  display: block;
+}
+
+.menuLine {
+  width: 510px;
+  height: 1px;
+  background-color: #000;
+}
+
+
+
+
+
+/* ------------------------- 
+● ピックアップsection                 
+　------------------------- */
+.pickupSec {
+  width: 1366px;
+  height: 1759px;
+}
+
+.sirakawa {
+  width: 420px;
+  height: 204px;
+  margin: 0 803px 0 143px;
+}
+
+h5 {
+  width: 324px;
+  height: 36px;
+  margin: 0 auto;
+  font-size: 36px;
+  line-height: 36px;
+}
+
+.sectionLine2 {
+  /* 線 */
+  height: 1px;
+  width: 420px;
+  background-color: #000;
+  margin: 20px 0;
+}
+
+.sirakawaP {
+  width: 420px;
+  height: 128px;
+  line-height: 32px;
+  text-align: justify;  /* 全部あってるけれど行によって少しずれがある。これを入れると揃う */
+}
+
+.kansireiOnsen1 {
+  /* width: 1080px; */
+  /* height: 340px; */
+  width: max-content;
+  display: flex;
+  margin: 60px auto 80px;
+  gap: 60px;
+  align-items: flex-start;
+}
+
+.imgOnsen {
+  width: 600px;
+  height: 340px;
+  object-fit: cover;
+}
+
+.onsenMawari {
+  width: 420px;
+  height: 340px;
+  display: flex;
+  align-items: center;
+}
+
+.onsen {
+  /* 文章 */
+  /* width: 420px; */
+  line-height: 32px;
+}
+
+.kansireiShasin {
+  width: 1080px;
+  height: 214px;
+  margin: 0 auto 80px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.imgMachi,
+.imgHotel {
+  width: 510px;
+  height: 214px;
+  object-fit: cover;
+}
+
+.kansireiBunsyou {
+  /* width: 618px; */
+  /* height: 20px; */
+  line-height: 20px;
+  text-align: center;
+  /* margin: 0 auto; */
+}
+
+.hasu {
+  /* 横並び */
+  width: 1080px;
+  height: 325px;
+  margin: 80px auto;
+  display: flex;
+  justify-content: space-between;
+}
+
+.imgHasunoha {
+  width: 600px;
+  height: 325px;
+  object-fit: cover;
+}
+
+.hasunohana {
+  width: 420px;
+  height: 325px;
+}
+
+.hasuBnsyou {
+  /* 文章 */
+  width: 420px;
+  height: 96px;
+  line-height: 32px;
+  text-align: justify;  /* 全部あってるけれど行によって少しずれがある。これを入れると揃う */
+}
+
+.imgHasuhana {
+  width: 420px;
+  height: 209px;
+  margin-top: 20px;
+  object-fit: cover;
+}
+
+
+
+
+
+
+/* ------------------------- 
+● モーダル                
+　------------------------- */
+.openModal {
+  /* margin-left: 390px;
+  margin-top: 20px; */
+  /* 枠線の太さを3px、実線、色は#EDA184 透明度 20％ ボーダー */
+  /* border: 3px solid rgba(237, 161, 132, 0.2); */
+  /* デフォルトのボタン外観をリセットして、意図した見た目を確実にする */
+  /* background: none;
+  appearance: none;         Chrome や Safari でも reset 対応 */
+  /* padding: 1em 0.8em;       読みやすいデフォルト余白 */
+
+
+  /* ↑　高橋さんのコードから▲形が変わってしまうのでコメントアウト */
+  font: inherit;  /* 親のフォント設定を引き継ぐ */
+  cursor: pointer;
+  transition: all 0.2s ease;  /* ホバー時の効果を自然に */
+}
+
+.modal {
+  display: none;  /* 初期状態は非表示 */
+  position: fixed;
+  z-index: 999;
+  inset: 0;  /* top, right, bottom, left を一括指定 */
+  width: 100vw;  /* ビューポート幅  */
+  height: 100vh; /* ビューポート高 */
+  /* overflow-y: auto; 内容が多い場合に縦スクロール */
+  background-color: rgba(0, 0, 0, 0.5);  /* 背景を半透明に */
+  margin: 0 auto;
+  left: 0;
+  top: 0;  
+  /* overflow: auto; */
+  justify-content: center;
+  align-items: center;
+}
+
+/* モーダルの中身 */
+.modalContent {
+  /* margin: 20% auto;  ▲高さ真ん中へ */
+  height: 675px;
+  width: 675px;
+  padding: 60px 60px;  /* ▲padding追加 */
+  border-radius: 5px;
+  position: relative;
+  background-color: #ffffff;
+}
+
+.modalContentImg {
+  display: flex;
+  justify-content: center;
+  width: 555px;
+  height: 555px;
+  /* margin-top: 40px; */
+  /* gap: 60px; */
+}
+
+/* 閉じるボタン */
+.close {
+  position: absolute;
+  top: 20px;  /* ボタンの上からの位置 */
+  right: 20px;  /* ボタンの右からの位置 */
+  width: 36px;  /* ボタンの幅 */
+  height: 36px;  /* ボタンの高さ */
+  background-image: url('../../common/images/pcMordalCloseButton.png');  /* 画像のパス */
+  background-size: cover;  /* 画像をボタンのサイズに合わせて調整 */
+  background-position: center;  /* 画像を中央に配置 */
+  border: none;  /* ボーダーを削除 */
+  cursor: pointer;  /* カーソルをポインターに変更 */
+  opacity: 0.8;  /* 透明度を設定 */
+  transition: opacity 0.3s ease;  /* ホバー時の透明度変化をスムーズに */
+}
+
+.close:hover {
+  opacity: 1;  /* ホバー時に透明度を100%に */
+}
+
+
+
+
+
+/* -------------------------------------------------------- */
+/* -------------------------------------------------------- */
+
+
+/* ------------------------- 
+  ■ スマホ向け               
+  　------------------------- */
+@media screen and (max-width: 768px) {
+  body {
+    font-size: 12px;
+  }
+
+
+ /* トップに戻るボタン*/
+  .back2TopButton {
+    top: calc(100vh / 2 - 24px);
+    right: calc((100% - 375px) / 2 + 4px);
+  }
+
+  .back2TopButton img {
+    width: 48px;
+    height: 48px;
+  }
+
+
+  /* ------------------------- 
+  ■ メイン                
+  　------------------------- */
+
+  /* ページごとにヘッダの文字の位置とサイズを指定 */
+  .topLogo {
+    top: 120px;
+    left: 88px;
+    width: 199px;
+    height: 372px;
+  }
+
+  /* 文章 */
+  .topBunsyou {
+    width: 247px;
+    height: 57.6px;
+    bottom: 8px;
+    /* margin: 109.4px 20px 8px 108px; */
+    color: #ffffff;
+    font-weight: bold;
+    line-height: 19.2px;
+    text-align: justify;
+  }
+
+
+
+  /* パンくず */
+  .navMnu {
+    width: 375px;
+    height: 32px;
+    font-size: 16px;
+    padding: 8px 221px 8px 20px;
+    border-bottom: 1px solid #000000;
+  }
+
+ 
+
+  /* ------------------------- 
+  ■ メイン                
+  　------------------------- */
+  /* タイトル */
+  .h2FretPattern {
+    width: 220px;
+    height: 40px;
+    margin: 20px 78px 40px 77px;
+  }
+
+  .migi {
+    width: 220px;
+    height: 40px;
+    margin: 20px auto 60px;
+  }
+
+  h2 {
+    font-size: 24px;
+    width: 220px;  /* アンダーラインのwidthで */
+    height: 24px;
+    margin: 8px auto;
+    line-height: 24px;
+  }
+
+  .komoji {
+    line-height: 12px;
+  }
+
+
+  /* ------------------------- 
+  ■ アトラクションsection                 
+  　------------------------- */
+  .attractionSec {
+    width: 100%;
+    height: 1675.8px;
+  }
+
+  h3 {
+    width: 100%;  /* 合わせて微調整 */
+    height: 24px;
+    font-size: 24px;
+    font-weight: bold;
+    line-height: 24px;
+    letter-spacing: 0.3em;
+    margin: 0 auto 20px;
+    text-align: center; 
+  }
+
+
+  /* 安平老街 */
+  .anpinRougai {
+    width: 295px;
+    height: auto;
+    margin: 0 auto;
+    padding-bottom: 0;
+  }
+
+  .anpinRougai1 {
+    /* 一段目.写真とtexts横並び解除 */
+    flex-direction: column;
+    margin-bottom: 0;
+  }
+
+  .imgMain {
+    width: 295px;
+    height: 221px;
+    margin: 0 auto 20px;
+  }
+
+  .bunsyo1 {
+    width: 295px;
+    height: 169.6px;
+    padding: 8px 36px;
+    line-height: 19.2px;
+    margin-bottom: 20.4px;
+    background-color: #64C99B33;  /* 64C99Bの透明度20％ */
+    text-align: justify;  /* 全部あってるけれど行によって少しずれがある。これを入れると揃う */
+  }
+
+  .anpinRougai2 {
+    /* 二段目 */
+    width: 295px;
+    height: 224px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;  /* はみ出た分折り返し */
+  }
+
+  .imageSet {
+    /* 横並びの写真 */
+    width: 295px;
+    height: 150px;
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+  }
+
+  .imgSub {
+    width: 137.5px;
+    height: 150px;
+  }
+
+  .bunsyo2 {
+    width: 295px;
+    height: 54px;
+    padding: 8px 32px;
+    margin: 20px auto 0;
+    line-height: 19.2px;
+    background-color: #64C99B33;  /* 64C99Bの透明度20％ */
+  }
+
+
+
+
+/* ----セクションの間の線 ---- */
+  .sectionLine {
+    height: 1px;
+    width: 223px;
+    background-color: #000;
+    margin: 40px auto;
+  }
+
+
+  /*　赤崁楼  */
+  .sekikanrou {
+    width: 296px;
+    height: 716.8px;
+    margin: 0 auto;
+  }
+
+  .sekikanrou1 {
+    /* 一段目.写真とtexts横並び解除 */
+    flex-direction: column;
+    margin-bottom: 0;
+  }
+
+  .imgMain2 {
+    width: 295px;
+    height: 221px;
+    object-fit: cover;
+    margin: 0 auto 20px;
+  }
+
+  .bunsyo3 {
+    width: 295px;
+    height: 188.8px;
+    padding: 8px 36px;
+    line-height: 19.2px;
+    background-color: #64C99B33;  /* 64C99Bの透明度20％ */
+    text-align: justify;  /* 全部あってるけれど行によって少しずれがある。これを入れると揃う */
+  }
+
+  .sekikanrou2 {
+    /* 二段目 */
+    width: 295px;
+    height: 223px;
+    margin: 20px auto;
+    display: flex;
+    flex-wrap: wrap;  /* はみ出た分折り返し */
+  }
+
+  .sikaku {
+    width: 295px;
+    height: 53px;
+    background-color: #64C99B33;  /* 64C99Bの透明度20％ */
+    margin: 20px auto 0;
+  }
+
+  .bunsyo4 {
+    width: 228px;
+    height: 17px;
+    margin: 8px auto;
+    line-height: normal;
+    text-align: justify;  /* 全部あってるけれど行によって少しずれがある。これを入れると揃う */
+  }
+
+  .hutojiPc {
+    display: none;
+  }
+
+  .hutojiSp {
+    display: block;
+    font-weight: bold;
+    width: 62px;
+    height: 12px;
+    margin: 0 auto 8px;
+    line-height: 12px;
+  }
+
+
+
+
+
+  /* ------------------------- 
+  ■　グルメsection                
+  　------------------------- */
+  .gourmetSec {
+    width: 375px;
+    height: auto;
+  }
+
+  /* グルメの上下線 */
+  .sectionLineUe {
+    height: 1px;
+    width: 223px;
+    background-color: #000;
+    margin: 0 auto;
+  }
+
+  .sectionLineShita {
+    height: 1px;
+    width: 223px;
+    background-color: #000;
+    margin: 0 auto 60px;
+  }
+
+  .gourmetSec p:not(.setumei) {
+    width: 223px;
+    height: auto;
+    line-height: 19.2px;
+    margin: 12px auto ;
+  }
+
+  /* 行と列のレイアウト */
+  .menuGridContainer {
+    display: block;  /* gridを解除 */
+    width: 375px;
+    /* height: 1636.8px; */
+    margin: 0 auto;  /* ← 左右中央寄せに調整 */
+  }
+
+  .menu {
+    width: 335px;
+    height: auto;
+    margin: 0 auto 20px;
+  }
+
+  h4 {
+    width: 335px;
+    height: 56px;
+    text-align: center;
+    font-size: 32px;
+    line-height: 32px;
+    margin: 0 auto 8px;
+  }
+
+  .komoji2 {
+    display: block;  /* ブロックにして縦並び */
+    width: 100%;
+    height: 16px;
+    margin: 8px auto 0;
+    font-size: 16px;
+    line-height: 16px;
+  }
+
+  .menuGridContainer img {
+    width: 335px;
+    height: 130px;
+    object-fit: cover;
+    margin: 0 auto;
+  }
+
+  .setumei {
+    width: 223px;
+    height: 76.8px;
+    line-height: 19.2px;
+    margin: 8px auto;
+  }
+
+  .openModal {
+    width: 60px;
+    height: 12px;
+    line-height: 12px;
+    margin: 0 56px 0 auto;
+  }
+
+  .menuLine {
+    width: 223px;
+    height: 1px;
+    background-color: #000;
+    margin: 20px auto 0;
+  }
+
+
+
+
+
+
+  /* ------------------------- 
+  ■ ピックアップsection                 
+　------------------------- */
+  .pickupSec {
+    width: 375px;
+    height: auto;
+  }
+
+  .sirakawa {
+    width: 223px;
+    height: 144px;
+    margin: 0 auto 40px;
+  }
+
+  h5 {
+    width: 216px;
+    height: 24px;
+    margin: 0 auto;
+    font-size: 24px;
+    line-height: 24px;
+  }
+
+  .sectionLine2 {
+    /* 線 */
+    height: 1px;
+    width: 223px;
+    background-color: #000;
+    margin: 12px auto;
+  }
+
+  .sirakawaP {
+    width: 223px;
+    height: 96px;
+    line-height: 19.2px;
+  }
+
+  .kansireiOnsen1 {
+    /* width: 223px; */
+    /* height: 267.2px; */
+    display: block;
+    margin: 0 auto 20px;
+  }
+
+  .imgOnsen {
+    width: 223px;
+    height: 132px;
+    object-fit: cover;
+  }
+
+  .onsenMawari {
+    width: 223px;
+    height: fit-content; /* 子要素のサイズに合わせる */
+    display: block;
+    margin-top: 20px;
+  }
+
+  .onsen {
+    /* 文章 */
+    /* width: 223px; 親が指定しているのでいらない*/
+    /* height: 115.2px; 自動計算*/
+    /* margin: 20px auto; */
+    line-height: 19.2px;
+    letter-spacing: 0;
+    justify-content: space-between;/* デザインカンプのスマホ側では「ひとつで」の後に「、」がある。 */
+  }
+
+  .kansireiShasin {
+    width: 335px;
+    height: 81px;
+    margin: 0 auto 20px;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .imgMachi,
+  .imgHotel {
+    width: 157.5px;
+    height: 81px;
+    object-fit: cover;
+  }
+
+  
+  .kansireiBunsyou {
+    width: 223px;
+    height: 38.4px;
+    line-height: 19.2px;
+    margin: 0 auto 20px;
+    text-align: left;
+  }
+
+  .imgHasunoha {
+    width: 175px;
+    height: 122px;
+    object-fit: cover;
+    margin: 0 auto 20px;
+    ;
+    display: block;
+  }
+
+  .hasu {
+    width: 233px;
+    height: 341.6px;
+    margin: 0 auto;
+    display: block;  /* 横並びを縦に */
+  }
+
+  .hasunohana {
+    display: block;
+    width: 223px;
+    height: 199.6px;
+    margin: 0 auto;
+  }
+
+  .hasuBnsyou {
+    /* 文章 */
+    width: 223px;
+    height: 57.6px;
+    line-height: 19.2px;
+    margin: 0 auto 20px;
+  }
+
+  .imgHasuhana {
+    width: 175px;
+    height: 122px;
+    margin: 0 auto;
+    object-fit: cover;
+    display: block;
+  }
+
+
+
+
+
+  /* ------------------------- 
+    ■ モーダル                
+    　------------------------- */
+
+  .openModal {
+    /* margin-left: 390px;
+    margin-top: 20px; */
+    /* 枠線の太さを3px、実線、色は#EDA184 透明度 20％ ボーダー */
+    /* border: 3px solid rgba(237, 161, 132, 0.2); */
+    /* デフォルトのボタン外観をリセットして、意図した見た目を確実にする */
+    /* background: none;
+    appearance: none;         Chrome や Safari でも reset 対応 */
+    /* padding: 1em 0.8em;       読みやすいデフォルト余白 */
+
+
+    /* ↑　高橋さんのコード▲形が変わってしまうのでコメントアウト */
+    font: inherit;  /* 親のフォント設定を引き継ぐ */
+    cursor: pointer;
+    transition: all 0.2s ease;  /* ホバー時の効果を自然に */
+  }
+
+  .modal {
+    display: none;  /* 初期状態は非表示 */
+    position: fixed;
+    z-index: 999;
+    inset: 0;  /* top, right, bottom, left を一括指定 */
+    width: 375px;  /* ビューポート幅 
+    height: 100vh; /* ビューポート高 */
+    /* overflow-y: auto; 内容が多い場合に縦スクロール */
+    background-color: rgba(0, 0, 0, 0.5);  /* 背景を半透明に */
+    margin: 0 auto;
+    left: 0;
+    top: 0;  /* overflow: auto; */
+  }
+
+  /* モーダルの中身 */
+  .modalContent {
+    height: 375px;
+    width: 375px;
+    padding: 46px 46px;  /* ▲padding追加 */
+    border-radius: 5px;
+    position: relative;
+    background-color: #ffffff;
+  }
+
+  .modalContentImg {
+    display: flex;
+    justify-content: center;
+    width: 283px;
+    height: 283px;
+    /* margin-top: 40px; */
+    /* gap: 60px; */
+  }
+
+
+
+  /* 閉じるボタン */
+  .close {
+    position: absolute;
+    top: 8px;  /* ボタンの上からの位置 */
+    right: 8px;  /* ボタンの右からの位置 */
+    width: 28px;  /* ボタンの幅 */
+    height: 28px;  /* ボタンの高さ */
+    background-image: url('../../common/images/pcMordalCloseButton.png');  /* 画像のパス */
+    background-size: cover;  /* 画像をボタンのサイズに合わせて調整 */
+    background-position: center;  /* 画像を中央に配置 */
+    border: none;  /* ボーダーを削除 */
+    cursor: pointer;  /* カーソルをポインターに変更 */
+    opacity: 0.8;  /* 透明度を設定 */
+    transition: opacity 0.3s ease;  /* ホバー時の透明度変化をスムーズに */
+  }
+
+  .close:hover {
+    opacity: 1;  /* ホバー時に透明度を100%に */
+  }
+
+}
+
+
+
+
+/* 発表の前に
+　ローディングの表示時間をcommonのJavascriptを4200になおす */
+
+
+
+/* 現在の状況 
+　・確認訂正済み
+　・点滅に変更されていたローディング画面を還付通りに訂正した(commonのJavascript・CSS)
+
+
+/* 補足
+　・デザインカンプ上での間違いがいくつかあり、文章の構成上おかしいところは訂正しています。
+　　「。」がはいっていない、「、」のありなしなど
+　・パンくずのTopとHomeがスマホとパソコンで表示が違う件は先生に確認済みでグループでTopに統一することになった
+
+
+/* やること 
+  ・実務に向けた、柔軟なheightの設定の仕方にチャレンジする
+　・Javascriptの勉強をする
+
+
+/* 全体をやってみて思ったこと 
+　・メディアクエリでmarginautoも設定しておけば文字数が抑えられたと思う(やると他に影響が出てしまう可能性があるのでやめた方がいいと事)
+  ・柔軟性を考えてheightのautoや100％、minheghtを使いたいが使い分けがいまいち理解できずあまり使えなかった
+  ・*/
+
+
+/* 
+★共通基本ルール
+余白：4倍数
+PCコンテンツ幅：1200px
+font: Zen Kaku Gothic New
+font-size: ベースSP12px　PC20px
+                 4の倍数
+見出しfont-size: SP→24,12px,PC→48.24px
+ＳＰ幅:375px 
+PC幅:1366px
+
+
+★色
+青007AB7
+水色透明度　6CBAD8の透明度20％
+黒　000000
+白　FFFFFF
+青の透明度　007AB7の透明度90％
+オレンジの透明度　EDA184の透明度20％
+緑の透明度　64C99Bの透明度20％
+薄グレー　F4F4F4
+黒の透明度(中間グレー)　000000の透明度25％
+グレー　8F8F8F
+ */
+
+
+
+

@@ -1,0 +1,915 @@
+@charset "UTF-8";
+/* ページごとにHero画像を指定 */
+header {
+  background-image: url(../images/pcHeroFullTaipei.png); 
+}
+body {
+  line-break: strict;
+}
+#spKyuuhunn {
+  display: none;
+}
+#spKyuuhunn2 {
+  display: none;
+}
+/* lightbox：全画面オーバーレイ */
+#lightbox {
+  position: fixed;
+  inset: 0; /* top, right, bottom, left: 0 */
+  background: rgba(0, 0, 0, 0.75);
+  display: none; /* 初期は非表示 */
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  cursor: zoom-out;
+}
+
+/* 拡大画像 */
+#lightboxImage {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  user-select: none;
+  transform: scale(0.4);
+  opacity: 0;
+  transition: transform 0.5s ease, opacity 0.5s ease;
+}
+
+/* 表示時 */
+#lightboxImage.show {
+  transform: scale(1);
+  opacity: 1;
+}
+
+/* 閉じるアニメ中 */
+#lightboxImage.closing {
+  transform: scale(0.4);
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* UI上に透明クリックエリアを重ねる場合 */
+.lightbox-click-area {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0; /* 完全透明 */
+  cursor: zoom-in;
+}
+.lightbox-wrapper {
+  position: relative; /* クリックエリアの基準 */
+  display: block;     /* 中央寄せに必要 */
+  width: fit-content; /* 画像サイズに合わせる */
+  margin: 0 auto;     /* 中央寄せ */
+}
+/* ページごとにヘッダの文字の位置とサイズを指定 */
+.topLogo {
+  display: block;
+  position: absolute;
+  top: 94px;
+  left: 280px;
+  width: 300px;
+  height: 539.82px;
+}
+.mainComment {
+  width: 467px;
+  height: 96px;
+  margin: 558px 20px 20px 713px;
+  color: #fff;
+  font-weight: bold;
+  font-size: 20px;
+  line-height: 32px;      
+  text-align: justify;     
+}
+.breadCrumb {
+  list-style: none;
+  display: flex;
+  font-size: 20px;
+  border-bottom: 1px solid black;
+  padding-left: 103px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+  width: 100%;
+  height: 60px;
+  box-sizing: border-box;
+}
+.breadCrumb li::after {
+  content: "＞";
+}
+.breadCrumb li:last-child::after {
+  content: "";
+}
+
+
+
+
+/* attraction */
+
+
+#pcJiufenMain {
+    width: 600px;
+    height: 360px;
+    object-fit: cover; 
+}
+#spJiufenMain {
+  display: none;
+}
+.imageWithText {
+    display: flex;
+    align-items: flex-start;
+    margin-top: 20px;
+    margin-left: 103px;
+}
+.imageWithText2 {
+    display: flex;
+    align-items: flex-start;
+    margin-top: 20px;
+    margin-left: 103px;
+}
+#pcJiufenSub {
+    width: 290px;
+    height: 167px;
+}
+#pcJiufenSub2 {
+    width: 290px;
+    height: 167px;
+    margin-left: 20px;
+}
+#spTaipei101 {
+  display: none;
+}
+#spTaipei1012 {
+  display: none;
+}
+#attraction1 {
+    background-color: rgba(108, 186, 216, 0.2);
+    max-width: 500px;
+    max-height: 360px;
+    font-size: 20px;
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    margin-left: 60px;
+    line-height: 1.6;
+    text-align: justify;
+}
+#attraction2 {
+    background-color: rgba(108, 186, 216, 0.2);
+    width: 500px;
+    height: 160px;
+    font-size: 20px;
+    padding-left: 40px;
+    padding-right: 40px;
+    margin-left: 60px;
+    text-align: center;
+    justify-content: center;
+    padding-top: 40px;
+}
+.attraction3 {
+  font-weight: bold;
+  padding: 40px;
+}
+#attraction4 {
+    background-color: rgba(108, 186, 216, 0.2);
+    width: 500px;
+    height: 160px;
+    font-size: 20px;
+    padding-left: 40px;
+    padding-right: 40px;
+    margin-left: 60px;
+    text-align: center;
+    justify-content: center;
+    padding-top: 40px;
+}
+/* nightmarket */
+
+
+.nightMarketText {
+  margin-left: 143px;
+  display: block;
+  width: 420px;
+  font-size: 20px;
+  line-height: 1.6;
+  text-align: justify;
+}
+#nightMarket {
+  width: 540px;
+  height: 264px;
+  margin-left: 160px;
+}
+#spNightMarket {
+  display: none;
+}
+#nightMarket2 {
+  width: 540px;
+  height: 264px;
+  margin-left:120px;
+  margin-top: 120px;
+}
+#spNightMarket2 {
+  display: none;
+}
+.nightMarketWrapper {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  margin-top: 80px;
+}
+.contentWrapper {
+  display: flex;
+  align-items: center;
+}
+.gridContainer {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); 
+  grid-template-rows: repeat(2, auto);   
+  gap: 40px; /* 要素間の余白 */
+  max-width: 600px;
+  margin-top: 120px;
+  margin-left: 143px;
+}
+
+.gridItem {
+  background-image: url(../images/pcButtonFlame.png); 
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  width: 210px;
+  height: 90px;
+  font-size: 18px;
+}
+
+.gridItemImg {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  object-fit: fill; /* 比率を維持せずに要素いっぱいに */
+  z-index: -1;
+}
+
+.gridItem span {
+  position: relative; /* 文字は上に重ねる */
+}
+.access {
+  font-size: 24px;
+  margin-left: 175px;
+}
+ .openModal {
+    /* 枠線の太さを3px、実線、色は#EDA184 透明度 20％ ボーダー */
+  /*border: 3px solid rgba(237, 161, 132, 0.2);
+  /* デフォルトのボタン外観をリセットして、意図した見た目を確実にする */
+  background: none;
+  appearance: none;         /* Chrome や Safari でも reset 対応 */
+  /*padding: 1em 0.8em;        読みやすいデフォルト余白 */
+  font: inherit;            /* 親のフォント設定を引き継ぐ */
+  cursor: pointer;
+  transition: all 0.2s ease; /* ホバー時の効果を自然に */
+} 
+/* モーダルの基本スタイル */
+.modal {
+  display: none; /* 初期状態は非表示 */
+  position: fixed;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow-x: auto;
+  background-color: rgba(0, 0, 0, 0.5); /* 背景を半透明に */
+}
+/* モーダルの中身 */
+.modalContent {
+  background-color: #007AB7;
+  margin: 0 auto;
+  height: 604px;
+  width: 100%;
+  border-radius: 5px;
+  position: relative;
+}
+.modalContainer {
+  align-items: flex-start;
+  display: flex;
+  margin-left: 103px;
+}
+.modalImageBox {
+  margin-top: 40px;
+}
+.modalImage {
+  font-size: 36px;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 20px;
+}
+.modalTextContent {
+  margin-top: 96px;
+  margin-left: 60px;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  line-height: 1.6;
+}
+.businessHours {
+  margin-top: 20px;
+  text-align: center;
+  line-height: 1.6;
+}
+/* 閉じるボタン */
+.close {
+  position: absolute;
+  top: 20px; /* ボタンの上からの位置 */
+  right: 20px; /* ボタンの右からの位置 */
+  width: 36px; /* ボタンの幅 */
+  height: 36px; /* ボタンの高さ */
+  background-image: url('../../common/images/pcMordalCloseButton.png'); /* 画像のパス */
+  background-size: cover; /* 画像をボタンのサイズに合わせて調整 */
+  background-position: center; /* 画像を中央に配置 */
+  border: none; /* ボーダーを削除 */
+  cursor: pointer; /* カーソルをポインターに変更 */
+  opacity: 0.8; /* 透明度を設定 */
+  transition: opacity 0.3s ease; /* ホバー時の透明度変化をスムーズに */
+}
+
+.close:hover {
+  opacity: 1; /* ホバー時に透明度を100%に */
+}
+
+.modalSentence {
+  width: 500px;
+  height: 192px;
+  font-size: 20px;
+  line-height: 1.6;
+  text-align: justify;
+}
+
+/*Access */
+
+
+#pcAccess {
+  width: 1160px;
+  height: 336px;
+}
+
+.pcAccessPhoto {
+  display: block;
+  width: 1160px;
+  height: 336px;
+  margin: 80px auto 0 auto;
+}
+.spAccessPhoto {
+  display: none;
+}
+.modalContentImage {
+  width: 600px;
+  height: 468px;
+}
+.spModalContentImage {
+  display: none;
+}
+.mrtContainer {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  justify-content: center;
+  width: 1040px;
+  height: 832px;
+  margin: 120px auto 20px auto;
+}
+    .mrtBox {
+      width: 480px;
+      height: 406px;
+      line-height: 1.6;
+      font-size: 24px;
+    }
+    .mrtBox1 {
+      width: 480px;
+      height: 406px;
+      line-height: 1.6;
+      font-size: 24px;
+      margin-left: 80px;
+    }
+    .mrtBox2 {
+      width: 480px;
+      height: 406px;
+      line-height: 1.6;
+      font-size: 24px;
+      margin-top: 20px;
+    }
+    .mrtBox3 {
+      width: 480px;
+      height: 406px;
+      line-height: 1.6;
+      font-size: 24px;
+      margin-left: 80px;
+      margin-top: 20px;
+    }
+    .mrtTitle {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      margin: 0 0 40px 0;
+      width: 100%;
+      text-align: center;
+    }
+    
+    .blackSquare {
+      width: 24px;
+      height: 24px;
+      background-color: black;
+      display: inline-block;
+      font-size: 24px;
+      margin-right: 2px;
+    }
+
+    .mrtSubTitle {
+      font-weight: normal;
+    }
+    
+    #accessSentence {
+      width: 400px;
+      margin: 0 auto;
+      text-align: justify;
+    }
+    #yuuyuuCard {
+      width: 246px;
+      height: 155px;
+      margin-left: 840px;
+      margin-top: 40px;
+      margin-bottom: 80px;
+    }
+    #spYuuyuuCard {
+      display: none;
+    }
+    
+    
+    /* 共通部分 */
+
+
+h3 {
+    font-size: 36px;
+    margin-left: 103px;
+    font-size: 36px;
+    font-weight: bold;
+    margin-top: 80px;
+}
+#horizonRule {
+    width: 480px;
+    margin: auto;
+    margin-top: 80px;
+}
+#horizonRule2 {
+  width: 420px;
+  margin: 0px 0px 36px 0px;
+}
+#horizonRule3{
+  width: 420px;
+  margin: 36px 0px 0px 0px;
+}
+#horizonRule4 {
+  width: 480px;
+  margin: 80px auto 100px auto;
+}
+#horizonRule5 {
+  width: 420px;
+  margin-top: 40px;
+  margin-left: 157px;
+}
+#horizonRule6 {
+  width: 480px;
+  margin: 80px auto 100px auto;
+}
+.rightTitle {
+  margin-left: 733px;
+}
+.downTitle {
+  margin-bottom: 80px;
+  margin-left: 103px;
+}
+.pageTop {
+  display: block;
+  position: fixed;
+  top: calc(100vh / 2 - 50px);
+  right: calc((100% - 1366px) / 2 + 20px);
+  z-index: 500;
+}
+
+.pageTop img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+
+
+
+
+
+
+/*
+  スマホ向け
+*/
+@media screen and (max-width: 768px) {
+  header {
+    background-image: url(../images/spHeroFullTaipei.png);
+  }
+  .blackSquare {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  background-color: black;
+  vertical-align: middle;
+}
+.mainTitle,
+.mrtSubTitle {
+  line-height: 1;
+  font-size: 12px;
+}
+    .info {
+      height: 12px;
+      display: flex;
+      align-items: center; /* 縦中央揃え */
+      font-size: 12px;
+}
+
+  .downTitle {
+    margin-top: 60px;
+  }
+  .textText {
+    letter-spacing: 0.05rem;
+  }
+  .mobileHidden {
+    display: none;
+  }
+  .h2FretPattern {
+    margin: 20px auto 0px auto;
+  }
+  h3 {
+    width: 48px;
+    height: 24px;
+    font-size: 24px;
+    margin: 40px auto 0px auto;
+  }
+  #pcJiufenMain {
+    display: none;
+  }
+  #spJiufenMain {
+    display: block;
+    width: 295px;
+    height: 221px;
+    margin: 20px auto 0px auto;
+  }
+ .imageWithText {
+  display: flex;
+  flex-direction: column;
+  margin: 0px;
+}
+.attractionImage {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 20px;
+  margin: 20px auto 0px auto;
+}
+#pcJiufenSub {
+  display: none;
+}
+#pcJiufenSub2 {
+  display: none;
+}
+#spKyuuhunn {
+  display: block;
+  width: 137.5px;
+  height: 225px;
+  margin: 0px 0px 0px 0px;
+}
+#spKyuuhunn2 {
+  display: block;
+  width: 137.5px;
+  height: 225px;
+  margin: 0px 0px 0px 0px;
+}
+#spTaipei101 {
+  display: block;
+  width: 137.5px;
+  height: 225px;
+  margin: 0px 0px 0px 0px;
+}
+#spTaipei1012 {
+  display: block;
+  width: 137.5px;
+  height: 225px;
+  margin: 0px 0px 0px 0px;
+}
+#attraction1 {
+  width: 295px;
+  height: 246.4px;
+  font-size: 12px;
+  padding: 8px 36px 8px 36px;
+  margin: 20px auto 0px auto;
+  line-height: 1.6;
+}
+#attraction2 {
+  font-size: 12px;
+  width: 295px;
+  height: 53px;
+  padding: 8px 0px 0px 0px;
+  margin: 20px auto 0px auto;
+}
+#attraction4 {
+  font-size: 12px;
+  width: 295px;
+  height: 48px;
+  padding: 8px 0px 0px 0px;
+  margin: 20px auto 0px auto;
+}
+.attraction3 {
+  font-size: 12px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  margin: 0px 0px 0px 0px;
+}
+h3 {
+  width: 80px;
+  height: 24px;
+  font-size: 24px;
+  margin: 40px auto 0px auto;
+  text-align: center;
+}
+#horizonRule {
+  width: 223px;
+  margin: 40px auto 0px auto;
+}
+#horizonRule4 {
+  width: 223px;
+  margin: 40px auto 40px auto;
+}
+
+.nightMarketText {
+  width: 222px;
+  font-size: 12px;
+  line-height: 1.6;
+  margin: 60px 0px 0px 0px;
+  line-break: strict;
+}
+.nightMarketWrapper {
+  display: flex;
+  flex-direction: column;
+  margin-top: 0px;
+}
+#horizonRule2 {
+  margin: 0px 0px 12px 0px;
+  width: 222px;
+}
+#horizonRule3 {
+  margin:12px 0px 0px 0px;
+  width: 222px;
+}
+#nightMarket {
+  display: none;
+}
+#spNightMarket {
+  display: block;
+  width: 183px;
+  height: 122px;
+  margin: 40px auto 0px auto;
+}
+#spNightMarket2 {
+  display: block;
+  width: 183px;
+  height: 122px;
+  margin: 40px auto 0px auto;
+}
+.contentWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+#nightMarket2 {
+  display: none;
+}
+.gridItem {
+  background-image: url(../images/spButtonFlame.png); 
+  width: 131.5px;
+  height: 48px;
+  font-size: 12px;
+}
+.gridContainer {
+  margin: 20px auto 0px auto;
+  gap: 32px;
+  max-width: 295px;
+}
+.access {
+  width: 192px;
+  font-size: 12px;
+  margin: 40px auto 0px auto;
+}
+#horizonRule5 {
+  width: 223px;
+  margin: 12px auto 0px auto;
+}
+#horizonRule6 {
+  width: 223px;
+  margin: 40px auto 60px auto;
+}
+.pcAccessPhoto {
+  display: none;
+}
+.spAccessPhoto {
+  display: block; 
+  width: 335px;
+  height: 134px;
+  margin: 40px auto 20px auto;
+}
+#pcAccess {
+  width: 100%;
+  height: 134px;
+}
+.mrtTitle {
+  display: flex;
+  align-items: center; /* 縦方向中央揃え */
+  justify-content: flex-start; /* 左揃え（中央にしたいなら center に） */
+  font-weight: bold;
+  margin: 20px 0px 12px 0px;
+  width: 100%;
+  text-align: left;
+}
+#accessSentence {
+  font-size: 12px;
+  width: 223px;
+  margin: 0px auto 0px auto;
+}
+.mrtBox {
+  width: 223px;
+  margin: 0px auto 0px auto;
+  height: auto;
+}
+.mrtBox1 {
+  width: 223px;
+  margin: 0px auto 0px auto;
+  height: auto;
+}
+.mrtBox2 {
+  width: 223px;
+  margin: 0px auto 0px auto;
+  height: auto;
+}
+.mrtBox3 {
+  width: 223px;
+  margin: 0px auto 0px auto;
+  height: auto;
+}
+.mrtContainer {
+  display: flex;
+  flex-direction: column; 
+  align-items: center;          
+  margin: 40px auto 0px auto;;   
+  width: 100%;
+  height: auto;
+}
+footer {
+  width: 100%;
+  height: 349px;
+  font-size: 12px;
+}
+footer ul {
+  width: 195px;
+  margin: 0px auto 0px auto;
+}
+footer ul li {
+  justify-content: center;
+}
+.footerContainer {
+  margin: 0px 0px 0px 0px;
+  width: 100%;
+}
+.footerUnderline {
+  width: 195px;
+  margin: 0px auto 0px auto;
+}
+.topLogo {
+  position: absolute;
+  width: 199px;
+  height: 372px;
+  top: 120px;
+  left: 88px;
+}
+.mainComment {
+margin: 0px;
+  position: absolute;
+  top: 601.4px;
+  left: 108px;
+  width: 247px;
+  height: 57.6px;
+  font-size: 12px;
+  line-height: 1.6;
+}
+body {
+  max-width: 375px;
+}
+
+.modalContent {
+  width: 100%;
+}
+.ToTopPage {
+  max-width: 100%;
+}
+.pageTop {
+  top: calc(100vh / 2 - 24px);
+    right: calc((100% - 375px) / 2 + 4px);
+}
+.pageTop img {
+  width:48px;
+  height: 48px;
+}
+#spYuuyuuCard {
+  display: block;
+  max-width: 100%;
+  width: 95px;
+  height: 61px;
+  margin: 20px auto 60px auto;
+}
+#yuuyuuCard {
+  display: none;
+}
+.modalImage {
+  font-size: 24px;
+  width: 168px;
+  margin: 40px auto 0px auto;
+  text-align: center;
+}
+.spModalContentImage {
+  display: block;
+  width: 335px;
+  height: 223px;
+  margin: 32px auto 0px auto;
+}
+.modalContentImage {
+  display: none;
+}
+.businessHours {
+  font-size: 12px;
+  margin: 0px 0px 0px 0px;
+}
+.modalSentence {
+  font-size: 12px;
+  width: 303px;
+  margin: 20px auto 20px auto;
+  padding-bottom: 0px;
+  height: 115.2px;
+  text-align: justify;
+}
+.modalContainer {
+  display: flex;
+  height: 667px;
+  flex-direction: column; /* ← 縦方向に並べる */
+  align-items: center;    /* 中央寄せ（任意） */
+  margin: 0px 0px 0px 0px;
+}
+.modalContent {
+  background-color: #007AB7;
+  margin: 0 auto;
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+  padding: 0px 0px 0px 0px;
+  box-sizing: border-box;
+}
+.modalTextContent {
+  width: 100%;
+  height: 668.2px;
+  margin: 0px 0px 0px 0px;
+  box-sizing: border-box;
+  padding-bottom: 0px;
+}
+.modalImageBox {
+  margin: 0px 0px 0px 0px;
+}
+/* .topNaviLogo {
+  width: 111px;
+  height: 45px;
+  margin-top: 3px;
+  margin-left: 20px;
+} */
+.breadCrumb {
+  font-size: 16px;
+  height: 32px;
+  padding: 8px 20px 8px;
+}
+.breadCrumb li::after {
+  content: ">";
+  margin: 0 0px;
+}
+.breadCrumb li:last-child::after {
+  content: "";
+  margin: 0 0px;
+}
+.drawerNavi {
+  height: 100vh;
+}
+}

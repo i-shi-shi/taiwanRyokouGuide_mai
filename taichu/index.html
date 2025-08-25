@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>台湾観光案内|台中</title>
+<link rel="stylesheet" href="../common/styles/reset.css">
+<link rel="stylesheet" href="../common/styles/commonStyle.css">
+<link rel="stylesheet" href="styles/style.css">
+<!-- 以下3行がフォント -->
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+ <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New&amp;display=swap" rel="stylesheet">
+</head>
+<body>
+   <!-- ローディング画面 -->
+ <div id="loading">
+    <img src="../common/mainLogoType.svg" id="loadingImage" alt="ローディング画像">
+  </div>
+    <header>
+        <div class="headerContainer">
+            <nav class="topNavi">
+                <img class="topNaviLogo" src="../common/mainLogoType.svg" alt="ヘッダーロゴ">
+                <ul class="topNaviMenu">
+                    <li><a href="../index.html">Top</a></li>
+                    <li><a href="../taipei/index.html">台北</a></li>
+                    <li><a href="../tainan/index.html">台南</a></li>
+                    <li><a href="../taichu/index.html">台中</a></li>
+                    <li>当サイトのポリシー</li>
+                    <li>お問い合わせ</li>
+                </ul>
+            </nav>
+
+           
+            <!-- 台北／台中／台南ページは、SP向けの場合、左上にロゴを出す -->
+            <img src="../common/mainLogoType.svg" class="headerSmallLogo" alt="台湾ロゴ">
+            <button id="drawerOpenBtn"><img src="../common/images/drawerOpenBtn.svg"></button>
+
+
+             <!-- 画面外のdrawer menuを隠すため、さらにdivで囲う -->
+            <div id="drawerNaviContainer">
+                <nav id="drawerNavi">
+                    <img class="drawerLogo" src="../common/mainLogoType.svg" alt="ヘッダーロゴ">
+                    <button id="drawerCloseBtn"><img src="../common/images/drawerCloseBtn.svg"></button>
+                    <p class="drawerNaviTextMenu">Menu</p>
+                    <a href="index.html#" class="drawerNaviTextTop drawerNaviUnderline drawerNaviLink">
+                        <p>TOP</p>
+                    </a>
+                    <a href="../taipei/index.html" class="drawerNaviTextTaipei drawerNaviUnderline drawerNaviLink">
+                        <p>台北</p>
+                    </a>
+                    <a href="../taichu/index.html" class="drawerNaviTextTaichu drawerNaviUnderline drawerNaviLink">
+                        <p>台中</p>
+                    </a>
+                    <a href="../tainan/index.html" class="drawerNaviTextTainan drawerNaviUnderline drawerNaviLink">
+                        <p>台南</p>
+                    </a>
+                    <p class="drawerNaviTextPolicy drawerNaviUnderline">当サイトのポリシー</p>
+                    <p class="drawerNaviTextQuery drawerNaviUnderline">お問い合わせ</p>
+                </nav>
+            </div>
+
+            <!-- ★★★各ページに合わせ、以下の画像を切り替える -->
+            <img src="images/pcMainLogoTaichu.svg" class="topLogo" alt="メインロゴ">
+
+            <ul class="snsIcons">
+                <li><a href="https://www.facebook.com/" target="_blank"><img src="../common/images/facebookLogoPrimary.png" class="snsIconsImage"></a></li>
+                <li><a href="https://www.instagram.com/" target="_blank"><img src="../common/images/instagramGlyphGradient.png" class="snsIconsImage"></a></li>
+                <li><a href="https://www.x.com/" target="_blank"><img src="../common/images/xLogoWhite.png" class="snsIconsImage"></a></li>
+            </ul>
+            <div class="mainComment">
+              <p>台湾で2番目の大都市を誇る台中市。台中市は台湾中部の台中盆地にあり、いくつもの河川が台中市の中心地を貫いています。</p>
+            </div>
+            <!-- ★★★各ページの説明を入れる。それぞれのcssも記述 -->
+            <!-- <div class="..."></div> -->
+        </div>
+</header>
+
+ <!-- パンくずリスト -->
+  <nav aria-label="breadCrumb">
+    <ol class="breadCrumb">
+      <li><a href="../index.html">Top</a></li>
+      <li><a href="../index.html#travel">Travel</a></li>
+      <li><a href="../taichu/index.html">台中</a></li>
+    </ol>
+  </nav>
+<main>
+    <section class="attractionSec">
+            <h2 class="h2FretPattern">
+                <div class="h2Container">
+                    <span class="h2Main">Attraction</span>
+                    <span class="h2Sub">観光名所</span>
+                </div>
+            </h2>
+
+<h3>高美湿地</h3>
+<div class="gaomiWeltlandLarge">
+  <div class="imageTextBlock">
+    <img id="mainImage1"class="lightBoxTarget" src="images/pcGaomeiWetlandsMain.jpg" width="600px" height="360px" alt="pcGaomeiWetlandsMain">
+    <img id="spMainImage1"class="lightBoxTarget" src="images/gaomeiWetlandsMain.jpg" width="295px" height="211px" alt="spGaomeiWetlandsMain">
+    <p id="attractionDescription">
+        台中から北西へ約20km、大甲溪の河口に広がるおよそ1500ヘクタールの高美湿地は、天気など条件が重なると周りの風景を鏡面のように反射させることから、「台湾のウユニ塩湖」と呼ばれ注目を集めています。湿地には100種以上の鳥が生息しており、バードウォッチングを楽しんでいる人も多く、周辺には海から吹き付ける風を利用した風力発電の施設が立ち、人工物と自然の景色が独特の景観をつくり出す穴場のスポットです。
+      </p>
+      <p id="spAttractionDescription">
+        台中から北西へ約20km、大甲溪の河口に広がるおよそ1500ヘクタールの高美湿地は、天気など条件が重なると周りの風景を鏡面のように反射させることから、「台湾のウユニ塩湖」と呼ばれ近年注目を集めている。湿地には100種以上の鳥が生息しており、バードウォッチングを楽しんでいる人も多い。周辺には海から吹き付ける風を利用した風力発電の施設が立ち、人工物と自然の景色が融合して独特の景観をつくり出している。まだまだ穴場のスポットです。
+      </p>
+    <!-- </div> -->
+  </div>
+
+  <div class="imageTextBlock">
+    <img id="subImage1" class="lightBoxTarget" src="images/pcGaomeiWetlandsSub.jpg" width="600px" height="144px" alt="pcGaomeiWetlandsSub">
+    <img id="spSubImage1" class="lightBoxTarget" src="images/gaomeiWetlandsSub.jpg" width="295px" height="150px" alt="spGaomeiWetlandsSub">
+       <p id="attractionNote">おすすめ観光時間は干潮時日暮れとのタイミングが狙い時です。</p>
+    </div>
+  </div>
+</div>
+<hr id="horizontalRule">
+<h3>彩虹眷村</h3>
+<div class="rainbowVillageLarge">
+  <div class="imageTextBlock">
+    <img id="mainImage2" class="lightBoxTarget" src="images/pcRainbowVillageMain.jpg" width="600px" height="360px" alt="pcRainbowVillageMain">
+    <img id="spMainImage2" class="lightBoxTarget" src="images/RainbowVillageMain.jpg" width="295px" height="211px" alt="RainbowVillageMain">
+      <p id="attractionDescription1">
+         台湾中部台中市には「彩虹眷村」というあまりにもインパクトのある場所があります。一度見たら忘れられない鮮やかな色使いの絵で埋め尽くされたこの地区、日本語にすると「虹の村」と称されるこの場所は、家にも壁にも道路にもびっしりと絵が描かれています。そしてこの絵を描いたのは、たった一人のおじいちゃんなのです。今回は見れば元気になる台中市の必見スポットをご紹介します。
+      </p>
+  </div>
+  <div class="imageTextBlock">
+   <img id="subImage2" class="lightBoxTarget" src="images/pcRainbowVillageSub.jpg" width="600px" height="144px" alt="pcRainbowVillageSub">
+   <img id="spSubImage2" class="lightBoxTarget" src="images/rainbowVillageSub.jpg" width="295px" height="150px" alt="RainbowVillageSub">
+      <p id="attractionNote1">住民の方がいるので早朝や夜の訪問は控え、日中に訪れましょう。</p>
+    </div>
+  </div>
+</div>
+    </section>
+<hr id="horizontalRule2">
+    <section class="museumSec">
+  <h2 class="h2FretPatternRight">
+    <div class="h2Container">
+      <span class="h2Main">Museum</span>
+      <span class="h2Sub">博物館</span>
+    </div>
+  </h2>
+  <p class="introText">
+    文化の街とも呼ばれる台中。その中でもおすすめの博物館をご紹介します。
+  </p>
+
+  <div class="museumGridUpper">
+    <!-- 1. 新天地西洋博物館 -->
+    <div class="museumCard">
+      <p class="museumType">アンティーク美術館</p>
+      <h4 class="museumName">新天地西洋博物館</h4>
+      <img id="musuemImage1" class="lightBoxTarget" src="images/pcWesternMuseumNewPalace.jpg" alt="pcWesternMuseumNewPalace">
+      <img id="spMusuemImage1" class="lightBoxTarget" src="images/westernMuseumNewPalace.jpg" alt="pcWesternMuseumNewPalace">
+      <button class="openModal" data-target="modal1"><span class="openingHours">営業時間を見る</span></button>
+    </div>
+    <!-- モーダル1 -->
+    <div id="modal1" class="modal">
+      <div class="modalContent">
+        <span class="close" data-target="modal1"></span>
+        <p><strong>新天地西洋博物館</strong></p>
+        <div class="modalContentImg">
+        <img id="museumModal1" src="images/pcSubWesternMuseumNewPalace1.jpg" alt="pcSubWesternMuseumNewPalace1" width="380px" height="380px" class="museumImage">
+        <img id="spMuseumModal1" src="images/subWesternMuseumNewPalace1.jpg" alt="SubWesternMuseumNewPalace1" width="157.5px" height="165px" class="museumImage">
+        <img id="museumModal2" src="images/pcSubWesternMuseumNewPalace2.jpg" alt="pcSubWesternMuseumNewPalace2" width="380px" height="380px" class="museumImage">
+        <img id="spMuseumModal2" src="images/subWesternMuseumNewPalace2.jpg" alt="SubWesternMuseumNewPalace2" width="157.5px" height="165px" class="museumImage">
+        </div>
+        <p class="modalDescription">営業時間<br>全日：10:00〜18:00<br>住所：台湾台中市東区旱渓東路一段456号1階</p>
+      </div>
+    </div>
+
+    <!-- 2. アジア近代美術館 -->
+    <div class="museumCard">
+      <p class="museumType">科学美術館</p>
+      <h4 class="museumName">アジア近代美術館</h4>
+      <img id="museumImage2" class="lightBoxTarget" src="images/pcAsiaMuseumOfModernArt.jpg" alt="pcAsiaMuseumOfModernArt">
+      <img id="spMuseumImage2" class="lightBoxTarget" src="images/asiaMuseumOfModernArt.jpg" alt="AsiaMuseumOfModernArt">
+      <button class="openModal" data-target="modal2"><span class="openingHours">営業時間を見る</span></button>
+    </div>
+    <!-- モーダル2 -->
+    <div id="modal2" class="modal">
+      <div class="modalContent">
+        <span class="close" data-target="modal2"></span>
+        <p><strong>アジア近代美術館</strong></p>
+        <div class="modalContentImg">
+        <img id="museumModal3" src="images/pcSubAsiaMuseumOfModernArt1.jpg" alt="pcSubAsiaMuseum1" width="380px" height="380px" class="museumImage">
+        <img id="spMuseumModal3" src="images/subAsiaMuseumOfModernArt1.jpg" alt="SubAsiaMuseum1" width="157.5px" height="165px" class="museumImage">
+        <img id="museumModal4" src="images/pcSubAsiaMuseumOfModernArt2.jpg" alt="pcSubAsiaMuseum1" width="380px" height="380px" class="museumImage">
+        <img id="spMuseumModal4" src="images/subAsiaMuseumOfModernArt2.jpg" alt="SubAsiaMuseum1" width="157.5px" height="165px" class="museumImage">
+        </div>
+        <p class="modalDescription">営業時間<br>全日：9:30～17:00<br>住所：413台湾台中市霧峰區柳豐路500號</p>
+      </div>
+    </div>
+    </div>
+
+    <div class="museumGridLower">
+    <!-- 3. 勤美美術館 -->
+    <div class="museumCard">
+      <p class="museumType">屋内外美術館</p>
+      <h4 class="museumName">勤美術館</h4>
+      <img id="museumImage3" class="lightBoxTarget" src="images/pcCmpBlockMuseumOfArts.jpg" alt="pcCmpBlockMuseumOfArts">
+      <img id="spMuseumImage3" class="lightBoxTarget" src="images/cmpBlockMuseumOfArts.jpg" alt="pcCmpBlockMuseumOfArts">
+      <button class="openModal" data-target="modal3"><span class="openingHours">営業時間を見る</span></button>
+    </div>
+    <!-- モーダル3 -->
+    <div id="modal3" class="modal">
+      <div class="modalContent">
+        <span class="close" data-target="modal3"></span>
+        <p><strong>勤美術館</strong></p>
+        <div class="modalContentImg">
+        <img id="museumModal5" src="images/pcSubCmpBlockMuseumOfArts1.jpg" alt="pcSubCmpBlock1" width="380px" height="380px" class="museumImage">
+        <img id="spMuseumModal5" src="images/subCmpBlockMuseumOfArts1.jpg" alt="SubCmpBlock1" width="157.5px" height="165px" class="museumImage">
+        <img id="museumModal6" src="images/pcSubCmpBlockMuseumOfArts2.jpg" alt="pcSubCmpBlock2" width="380px" height="380px" class="museumImage">
+        <img id="spMuseumModal6" src="images/subCmpBlockMuseumOfArts2.jpg" alt="SubCmpBlock1" width="157.5px" height="165px" class="museumImage">
+        </div>
+       <p class="modalDescription">営業時間<br>全日：09:00〜17:00<br>住所：台中市西區館前路71號</p>
+      </div>
+    </div>
+
+    <!-- 4. 台中文学館 -->
+    <div class="museumCard">
+      <p class="museumType">歴史文学を学ぶ</p>
+      <h4 class="museumName">台中文学館</h4>
+      <img id="museumImage4" class="lightBoxTarget" src="images/pcTaichungLiteratureMuseum.jpg" alt="pcTaichungLiteratureMuseum">
+      <img id="spMuseumImage4" class="lightBoxTarget" src="images/TaichungLiteratureMuseum.jpg" alt="pcTaichungLiteratureMuseum">
+      <button class="openModal" data-target="modal4"><span class="openingHours">営業時間を見る</span></button>
+    </div>
+    <!-- モーダル4 -->
+    <div id="modal4" class="modal">
+      <div class="modalContent">
+        <span class="close" data-target="modal4"></span>
+        <p><strong>台中文学館</strong></p>
+        <div class="modalContentImg">
+        <img id="museumModal7"src="images/pcSubTaichungLiteratureMuseum1.png" alt="pcSubLiteratureMuseum1" width="380px" height="380px" class="museumImage">
+        <img id="spMuseumModal7" src="images/subTaichungLiteratureMuseum1.jpg" alt="pcSubLiteratureMuseum1" width="380px" height="380px" class="museumImage">
+        <img id="museumModal8"src="images/pcSubTaichungLiteratureMuseum2.png" alt="pcSubLiteratureMuseum2" width="380px" height="380px" class="museumImage">
+        <img id="spMuseumModal8"src="images/subTaichungLiteratureMuseum2.jpg" alt="pcSubLiteratureMuseum2" width="380px" height="380px" class="museumImage">
+        </div>
+        <p class="modalDescription">営業時間<br>全日：09:00〜17:00<br>住所：台中市楽群街38号</p>
+      </div>
+    </div>
+  </div>
+</section>
+<hr id="horizontalRule3">
+    <section class="sweetsSec">
+            <h2 class="h2FretPattern">
+                <div class="h2Container">
+                    <span class="h2Main">Sweets</span>
+                    <span class="h2Sub">スイーツ</span>
+                </div>
+            </h2>
+    <div class="miyaharaOphthalmology">
+    <h5 class="sweetsName">宮原眼科</h5>
+    <p class ="introText2">台湾全土でも大人気のスイーツが集まる台中市で絶対人気を誇るお店、宮原眼科をご紹介します。</p>
+    </div>
+    <div class="sweetParfait">
+    <img id="sweetsPic" class="lightBoxTarget" src="images/pcMiyaharaOphthalmologySweets.jpg" width="560px" height="346px" alt="pcMiyaharaOphthalmologySweets">
+     <img id="spSweetsPic" class="lightBoxTarget" src="images/miyaharaOphthalmologySweets.png" width="223px" height="148px" alt="pcMiyaharaOphthalmologySweets">
+    <p id="sweetsDescription1">
+      台湾の台中にある宮原眼科は、日本統治時代の1927年、日本人の宮原武熊という眼科医が開院し、1945年までは台中で最大規模の眼科診療所でした。宮原医師が日本に帰国後、パイナップルケーキとチーズケーキで有名な台湾の日出グループが、1年半の時間を費やし建物を修復し、店舗にしています。
+    </p>
+    </div>
+    </div>
+    <div class="sweetsInside">
+    <img id="sweetsPic2" class="lightBoxTarget" src="images/pcMiyaharaOphthalmologySub1.jpg" width="400px" height="600px" alt="pcMiyaharaOphthalmologySub1">
+    <img id="spSweetsPic2" class="lightBoxTarget" src="images/miyaharaOphthalmologySub1.png" width="157.5px" height="225px" alt="MiyaharaOphthalmologySub1">
+    <img id="sweetsPic3" class="lightBoxTarget" src="images/pcMiyaharaOphthalmologySub2.jpg" width="400px" height="600px" alt="pcMiyaharaOphthalmologySub2">
+    <img id="spSweetsPic3" class="lightBoxTarget" src="images/miyaharaOphthalmologySub2.png" width="157.5px" height="225px" alt="MiyaharaOphthalmologySub2">
+  </div>
+    <div class="sweetsTea">
+    <p id="sweetsDescription2">
+    そして現在は、宮原眼科の特徴ある建物や、そこで売られている台湾グルメやスイーツを楽しむ人々で、とても賑わっています。
+    </p>
+    <img id="sweetsPic4" class="lightBoxTarget" src="images/pcMiyaharaOphthalmologyTea.jpg" width="560px" height="346px" alt="pcMiyaharaOphthalmologyTea">
+    <img id="spSweetsPic4" class="lightBoxTarget" src="images/miyaharaOphthalmologyTea.png" width="223px" height="148px" alt="MiyaharaOphthalmologyTea">
+    </div>
+</section>
+<hr id="horizontalRule4">
+</main>
+<footer>
+  <div class="footerContainer">
+            <img src="../common/nationalFlag.svg" class="footerNationalFlag" alt="台湾国旗">
+            <div class="footerBody">
+                <nav class="footerNav">
+                    <ul>
+                        <li><a href="../index.html">TOPへもどる</a></li>
+                        <li><a href="../taipei/index.html">台北</a></li>
+                        <li><a href="../taichu/index.html">台中</a></li>
+                        <li><a href="../tainan/index.html">台南</a></li>
+                        <li>当サイトのポリシー</li>
+                        <li>お問い合わせ</li>
+                    </ul>
+                </nav>
+                <img class="footerLogo" src="../common/mainLogoType.svg" alt="フッターロゴ">
+                <ul class="footerSnsIcons">
+                    <li><a href="https://www.facebook.com/" target="_blank"><img src="../common/images/facebookLogoPrimary.png" class="snsIconsImage"></a></li>
+                    <li><a href="https://www.instagram.com/" target="_blank"><img src="../common/images/InstagramGlyphGradient.png" class="snsIconsImage"></a></li>
+                    <li><a href="https://www.x.com/" target="_blank"><img src="../common/images/xLogoWhite.png" class="snsIconsImage"></a></li>
+                </ul>
+            </div>
+        </div>
+      <div class="footerUnderline"></div>
+        <div class="footerCopyright">
+            <p>Copyright &copy; 2023 TAIWAN.traveler.cc</p>
+        </div>
+      </footer>
+   <a class="pageTop" href="#">
+    <div class="pageTopArrow">
+   <img src="images/toTop.png">
+   </div></a>
+
+  <!-- lightbox -->
+  <!-- <div id="lightbox" style="display: none;">
+  <img id="lightboxImage" src="" alt="">
+  </div>  -->
+
+    <script src="../common/scripts/commonScript.js"></script>
+    <!-- slick carouselのため -->
+    <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+    <script src="scripts/script.js"></script>
+</body>
+</html>

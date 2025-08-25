@@ -1,0 +1,809 @@
+@charset "UTF-8";
+
+/* ------------------------------
+  トップに戻るボタン
+ ------------------------------ */
+.back2TopButton {
+  display: block;
+  position: fixed;
+  top: calc(100vh / 2 - 50px);
+  right: calc((100% - 1366px) / 2 + 20px);
+  z-index: 500;
+}
+
+.back2TopButton img {
+  width: 100px;
+  height: 100px;
+  opacity: 0.5;
+}
+
+/* ------------------------------
+  ヘッダ
+ ------------------------------ */
+
+/* ページごとにHero画像を指定 */
+header {
+  background-image: url(../images/heroTaiwanFull.jpg);
+}
+
+/* ページごとにヘッダの文字の位置とサイズを指定 */
+.topLogo {
+  display: block;
+  position: absolute;
+  top: 174px;
+  left: 140px;
+  width: 780px;
+  height: auto;
+}
+
+/* ------------------------------
+  セクション共通
+ ------------------------------ */
+.sectionContainer {
+  width: 1200px;
+  padding: 20px 20px 80px 20px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ------------------------------
+  イントロダクション
+ ------------------------------ */
+.introduction1,
+.introduction2 {
+  width: 100%;
+  height: 458px;
+  position: relative;
+  /* 背景画像を30%の透明度とした場合、背景色が白だと明るすぎる */
+  background-color: #d9d9d9;
+}
+
+/* beforeに置くことで、背景画像だけ透明度30%とする */
+.introduction1::before,
+.introduction2::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-position: center center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  opacity: 0.3;
+  /* ここで 30% の不透明度に */
+  z-index: 0;
+  /* background-colorより前だが、他のアイテムより後ろにしたい
+     ⇒他のアイテムにz-index: 100;を設定 */
+}
+
+.introduction1::before {
+  background-image: url(../images/introductionPicture1.jpg);
+}
+
+.introduction2::before {
+  background-image: url(../images/introductionPicture2.jpg);
+}
+
+.introductionContainer {
+  display: flex;
+  padding-top: 80px;
+  padding-bottom: 80px;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.introductionDescription1 {
+  width: 464px;
+  position: relative;
+  z-index: 1;
+}
+
+.introductionDescription2 {
+  position: relative;
+  z-index: 1;
+  width: 420px;
+  padding-top: 60px;
+  padding-bottom: 60px;
+  border-top: 1px solid #000000;
+  border-bottom: 1px solid #000000;
+}
+
+.introductionPicture {
+  position: relative;
+  z-index: 1;
+  width: 636px;
+  height: 298px;
+  object-fit: cover;
+  /* 領域を覆うように切り抜き */
+  object-position: center center;
+}
+
+.introductionNationalFlag {
+  width: 104px;
+  height: 78px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 100px;
+}
+
+.desc11 {
+  font-size: 3rem;
+  line-height: 1.0;
+  margin-bottom: 20px;
+}
+
+.desc12 {
+  display: block;
+  font-size: 2rem;
+  line-height: 1.0;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #000000;
+  width: fit-content;
+}
+
+.desc21 {
+  font-size: 1.25rem;
+  line-height: 1.6;
+  text-align: justify;
+  padding: 0;
+}
+
+/* ------------------------------
+  ギャラリー
+ ------------------------------ */
+.swiper {
+  width: 900px;
+}
+
+.swiper-slide img {
+  display: block;
+  width: 295px;
+  height: 467px;
+  object-fit: cover;
+  transition: .7s;
+  /* アスペクト比を保ったまま切り抜き */
+  object-position: center;
+  margin: 0 auto;
+}
+
+/* 非アクティブ（左右）の画像 */
+.swiper-slide:not(.swiper-slide-active) img {
+  opacity: 0.3;
+  transform: scale(0.8);
+  /* 0.8倍に縮小 */
+}
+
+/* アクティブ（中央）の画像 */
+.swiper-slide-active img {
+  opacity: 1;
+  transform: scale(1);
+  /* 元の大きさ */
+  z-index: 1;
+}
+
+/* 前への矢印 */
+.gallerySwiperContainer .swiper-button-prev {
+  left: -20px;
+  width: 100px;
+  height: auto;
+}
+
+/* 次への矢印 */
+.gallerySwiperContainer .swiper-button-next {
+  right: -20px;
+  width: 100px;
+  height: auto;
+}
+
+.gallerySwiperContainer .swiper-button-next::after,
+.gallerySwiperContainer .swiper-button-prev::after {
+  background-repeat: no-repeat;
+  background-size: contain;
+  content: "";
+  width: 100px;
+  margin: auto;
+  height: 80px;
+}
+
+.gallerySwiperContainer .swiper-button-prev::after {
+  background-image: url(../images/sliderLeftArrow.png);
+}
+
+.gallerySwiperContainer .swiper-button-next::after {
+  background-image: url(../images/sliderRightArrow.png);
+}
+
+/* ページネーション */
+.gallerySwiperContainer .swiper-horizontal>.swiper-pagination-bullets,
+.gallerySwiperContainer .swiper-pagination-bullets.swiper-pagination-horizontal,
+.gallerySwiperContainer .swiper-pagination-custom,
+.gallerySwiperContainer .swiper-pagination-fraction {
+  bottom: -56px;
+}
+
+/* 非アクティブ時：淡い陰陽マーク */
+.gallerySwiperContainer .swiper-pagination-bullet {
+  background-color: transparent;
+  background-image: url('../images/yinYang.png');
+  background-size: contain;
+  background-repeat: no-repeat;
+  border-radius: unset;
+  opacity: 0.3;
+  /* アイコンのサイズ */
+  width: 32px;
+  height: 32px;
+  margin: 0 16px !important;
+  /* ドット間隔 */
+}
+
+/* アクティブ時：くっきり陰陽マーク */
+.gallerySwiperContainer .swiper-pagination-bullet-active {
+  background-image: url('../images/yinYang.png');
+  opacity: 1;
+}
+
+.gallerySwiperContainer {
+  margin-top: 160px;
+  margin-left: auto;
+  margin-right: auto;
+  width: 900px;
+  position: relative;
+}
+
+/* lightbox：スライダー画像をクリックしたら、画面上に最大表示 */
+#lightbox {
+  position: fixed;
+  inset: 0;
+  /* ⇒top／right／bottom／leftすべて0。画面全体を覆う定番の書き方 */
+  background: rgba(0, 0, 0, 0.75);
+  display: none;
+  /* 中央寄せ */
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  cursor: zoom-out;
+  /* クリックで閉じる感を出す */
+}
+
+#lightboxImage {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  /* 常に全体が見えるように拡大縮小。拡大も縮小も可 */
+  user-select: none;
+  /* テキストや画像の選択を禁止 */
+  transform: scale(0.4);
+  opacity: 0;
+  transition: transform 0.5s ease, opacity 0.5s ease;
+}
+
+/* 開いている状態 */
+#lightboxImage.show {
+  transform: scale(1);
+  opacity: 1;
+}
+
+/* 閉じるアニメ中 */
+#lightboxImage.closing {
+  transform: scale(0.4);
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* ------------------------------
+  トラベル
+ ------------------------------ */
+.h2right {
+  margin-right: 0;
+  margin-left: auto;
+}
+
+.travelBody {
+  display: flex;
+  gap: 220px;
+  align-items: stretch;
+  /* align-items: flex-start; */
+  justify-content: center;
+  margin-top: 120px;
+}
+
+.travelTextContainer {
+  display: flex;
+  align-items: center;
+  width: 420px;
+}
+
+.travelText {
+  display: block;
+  padding-top: 60px;
+  padding-bottom: 60px;
+  border-top: 1px solid #000000;
+  border-bottom: 1px solid #000000;
+  font-size: 1.25rem;
+  line-height: 1.6;
+  text-align: justify;
+}
+
+.travelMap {
+  position: relative;
+  width: 400px;
+  height: 611px;
+}
+
+.travelMapTaiwan {
+  position: absolute;
+  width: 225px;
+  height: 508px;
+  top: 0;
+  left: 79px;
+}
+
+.travelMap a {
+  width: auto;
+  display: inline-block;
+  z-index: 100;
+}
+
+.travelMap a img {
+  display: block;
+  width: 99px;
+  height: 209px;
+}
+
+.travelMap .travelMapTaipei {
+  position: absolute;
+  top: 61px;
+  right: 0;
+}
+
+.travelMap .travelMapTaichu {
+  position: absolute;
+  top: 90px;
+  left: 0;
+}
+
+.travelMap .travelMapTainan {
+  position: absolute;
+  bottom: 0;
+  left: 63px;
+}
+
+.travelUnderline {
+  display: block;
+  width: 480px;
+  height: 0;
+  margin-left: auto;
+  margin-right: auto;
+  border-bottom: 1px solid #000000;
+  margin-top: 80px;
+}
+
+/* ------------------------------
+  イベント
+ ------------------------------ */
+.eventItem {
+  display: flex;
+  width: 1160px;
+  align-items: stretch;
+  margin-top: 120px;
+}
+
+.eventItem+.eventItem {
+  margin-top: 80px;
+}
+
+.eventItemLeft {
+  width: 580px;
+}
+
+.eventItemRight {
+  width: 580px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 32px;
+}
+
+.eventItemTitle {
+  font-size: 2.25rem;
+  line-height: 1.6;
+  margin-bottom: 40px;
+}
+
+.eventPicture {
+  width: 580px;
+  height: 396px;
+  object-fit: cover;
+}
+
+.eventTermTitle {
+  font-size: 1.25rem;
+  line-height: 1.0;
+  font-weight: 600;
+}
+
+.eventTerm {
+  font-size: 1.25rem;
+  line-height: 1.0;
+}
+
+.eventDescription {
+  display: block;
+  font-size: 1.25rem;
+  line-height: 1.6;
+  text-align: justify;
+  width: 314px;
+  padding-top: 32px;
+  padding-bottom: 32px;
+  margin-bottom: 5px;
+  border-top: 1px solid #000000;
+  border-bottom: 1px solid #000000;
+}
+
+/* ------------------------------
+  基本情報
+ ------------------------------ */
+.sectionBasicInformation {
+  padding-top: 80px;
+}
+
+.basicInformation {
+  width: 1040px;
+  margin-left: auto;
+  margin-right: auto;
+  border: 1px solid #000000;
+}
+
+.basicInformationTitle {
+  font-size: 2.5rem;
+  line-height: 1.0;
+  text-align: center;
+  margin-top: 40px;
+  margin-bottom: 80px;
+}
+
+.basicInformationBody {
+  display: flex;
+  padding-right: 40px;
+  padding-left: 40px;
+  gap: 60px;
+  margin-bottom: 80px;
+}
+
+.basicInformationBodyItem {
+  font-size: 1.25rem;
+  line-height: 1.6;
+  width: 450px;
+  text-align: justify;
+}
+
+/* ------------------------------
+  スマホ向け
+ ------------------------------ */
+@media screen and (max-width: 768px) {
+
+  /* ------------------------------
+  セクション共通
+ ------------------------------ */
+  .sectionContainer {
+    width: 100%;
+    padding-top: 20px;
+    padding-bottom: 60px;
+    margin: 0;
+  }
+
+  .h2FretPattern {
+    margin-top: 20px;
+  }
+
+  /* ------------------------------
+  トップに戻るボタン
+ ------------------------------ */
+  .back2TopButton {
+    top: calc(100vh / 2 - 24px);
+    right: calc((100% - 375px) / 2 + 4px);
+  }
+
+  .back2TopButton img {
+    width: 48px;
+    height: 48px;
+  }
+
+  /* ------------------------------
+  ヘッダ
+ ------------------------------ */
+  .topLogo {
+    top: 200px;
+    left: 50%;
+    /* 親要素の横幅50%の位置 */
+    transform: translateX(-50%);
+    width: 335px;
+    height: auto;
+  }
+
+  /* ------------------------------
+  イントロダクション
+ ------------------------------ */
+  .introduction1,
+  .introduction2 {
+    height: auto;
+    justify-content: center;
+  }
+
+  .introduction1::before {
+    background-position: 78% center;
+  }
+
+  .introductionContainer {
+    padding-top: 20px;
+    padding-bottom: 60px;
+    /* justify-content: space-between; */
+    flex-direction: column;
+    justify-content: center;
+    gap: 60px;
+  }
+
+  .introductionDescription1 {
+    width: 100%;
+    text-align: center;
+  }
+
+  .introductionDescription2 {
+    width: 223px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .introductionPicture {
+    width: 335px;
+    height: 139px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .introductionNationalFlag {
+    width: 32px;
+    height: 24px;
+    margin-bottom: 40px;
+  }
+
+  .desc11 {
+    font-size: 1.25rem;
+    line-height: 1.0;
+    margin-bottom: 20px;
+  }
+
+  .desc12 {
+    font-size: 0.75rem;
+    padding-bottom: 12px;
+    /* 下線を引く */
+    border-bottom: 1px solid #000000;
+    margin: 0 auto;
+  }
+
+  .desc21 {
+    font-size: 0.75rem;
+    /* line-height: 1.6; */
+  }
+
+  /* ------------------------------
+  ギャラリー
+ ------------------------------ */
+  .swiper {
+    width: auto;
+  }
+
+  /* 前への矢印 */
+  .gallerySwiperContainer .swiper-button-prev {
+    left: 0px;
+    width: 70px;
+    height: auto;
+  }
+
+  /* 次への矢印 */
+  .gallerySwiperContainer .swiper-button-next {
+    right: 0px;
+    width: 70px;
+    height: auto;
+  }
+
+  /* 前への矢印 */
+  .gallerySwiperContainer .swiper-button-prev::after {
+    width: 70px;
+    height: 54px;
+  }
+
+  /* 次への矢印 */
+  .gallerySwiperContainer .swiper-button-next::after {
+    width: 70px;
+    height: 54px;
+  }
+
+  .gallerySwiperContainer {
+    margin-top: 80px;
+    width: auto;
+  }
+
+  /* 非アクティブ時：淡い陰陽マーク */
+  .gallerySwiperContainer .swiper-pagination-bullet {
+    /* アイコンのサイズ */
+    width: 24px;
+    height: 24px;
+    margin: 0 8px !important;
+    /* ドット間隔 */
+  }
+
+  /* ページネーション */
+  .gallerySwiperContainer .swiper-horizontal>.swiper-pagination-bullets,
+  .gallerySwiperContainer .swiper-pagination-bullets.swiper-pagination-horizontal,
+  .gallerySwiperContainer .swiper-pagination-custom,
+  .gallerySwiperContainer .swiper-pagination-fraction {
+    bottom: -44px;
+  }
+
+  /* ------------------------------
+  トラベル
+ ------------------------------ */
+  .h2right {
+    margin-right: auto;
+    margin-left: auto;
+  }
+
+  .travelBody {
+    display: block;
+    margin-top: 60px;
+  }
+
+  .travelTextContainer {
+    width: auto;
+  }
+
+  .travelText {
+    font-size: 0.75rem;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    width: 221px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .travelMap {
+    position: relative;
+    width: 255px;
+    height: 407px;
+    margin-top: 60px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .travelMapTaiwan {
+    width: 180px;
+    height: 355px;
+    top: 0;
+    left: 37px;
+  }
+
+  .travelMap a img {
+    width: 59px;
+    height: 126px;
+  }
+
+  .travelMap .travelMapTaipei {
+    top: 54.8px;
+    right: 0;
+  }
+
+  .travelMap .travelMapTaichu {
+    top: 82.42px;
+    left: 0;
+  }
+
+  .travelMap .travelMapTainan {
+    bottom: 0;
+    left: 52px;
+  }
+
+  .travelUnderline {
+    width: 223px;
+    border-bottom: 1px solid #000000;
+    margin-top: 60px;
+  }
+
+  /* ------------------------------
+  イベント
+ ------------------------------ */
+  .eventItem {
+    display: block;
+    margin-top: 60px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 335px;
+  }
+
+  .eventItem+.eventItem {
+    margin-top: 40px;
+  }
+
+  .eventItemLeft {
+    width: auto;
+    text-align: center;
+  }
+
+  .eventItemRight {
+    display: block;
+    width: auto;
+    text-align: center;
+  }
+
+  .eventItemTitle {
+    font-size: 1.25rem;
+    line-height: 1.6;
+    margin-bottom: 20px;
+  }
+
+  .eventPicture {
+    width: 335px;
+    height: 194px;
+    object-fit: cover;
+  }
+
+  .eventTermTitle {
+    font-size: 0.75rem;
+    line-height: 1.0;
+    margin-top: 20px;
+  }
+
+  .eventTerm {
+    font-size: 0.75rem;
+    line-height: 1.0;
+    margin-top: 8px;
+  }
+
+  .eventDescription {
+    display: block;
+    font-size: 0.75rem;
+    line-height: 1.6;
+    width: 223px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    margin-top: 20px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  /* -------------------
+    基本情報
+  -------------------- */
+  .basicInformation {
+    /* margin: 20px auto 60px auto; */
+    padding: 20px 20px 40px 20px;
+    width: 335px;
+  }
+
+  .basicInformationTitle {
+    font-size: 1.25rem;
+    line-height: 1.0;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 40px;
+  }
+
+  .basicInformationBody {
+    flex-direction: column;
+    padding: 0;
+    margin: 0;
+    gap: 40px;
+  }
+
+  .basicInformationBodyItem {
+    font-size: 0.75rem;
+    line-height: 1.6;
+    width: 100%;
+  }
+}
